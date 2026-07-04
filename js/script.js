@@ -23,6 +23,39 @@
   const cdHours = document.getElementById('cd-hours');
   const cdMinutes = document.getElementById('cd-minutes');
   const cdSeconds = document.getElementById('cd-seconds');
+  const winnersBanner = document.getElementById('winnersBanner');
+  const winnersBannerClose = document.getElementById('winnersBannerClose');
+
+  // ——— WINNERS BANNER ———
+  // The banner lives inside the fixed navbar, so it always stays tucked flush
+  // against the nav (no gap when the navbar shrinks on scroll). Because the
+  // banner adds to the navbar's height, we push page content down by the
+  // banner's height so nothing hides beneath it.
+  const BANNER_DISMISSED_KEY = 'winnersBannerDismissed';
+
+  function syncBannerLayout() {
+    const bannerVisible = winnersBanner && !winnersBanner.classList.contains('hidden');
+    const bannerHeight = bannerVisible ? winnersBanner.offsetHeight : 0;
+    document.documentElement.style.setProperty('--banner-offset', bannerHeight + 'px');
+  }
+
+  if (winnersBanner) {
+    if (localStorage.getItem(BANNER_DISMISSED_KEY) === 'true') {
+      winnersBanner.classList.add('hidden');
+    }
+    syncBannerLayout();
+    window.addEventListener('resize', syncBannerLayout);
+    window.addEventListener('load', syncBannerLayout);
+  }
+
+  if (winnersBannerClose) {
+    winnersBannerClose.addEventListener('click', function (e) {
+      e.preventDefault();
+      winnersBanner.classList.add('hidden');
+      localStorage.setItem(BANNER_DISMISSED_KEY, 'true');
+      syncBannerLayout();
+    });
+  }
 
   // ——— COUNTDOWN TIMER ———
   function pad(n) { return String(n).padStart(2, '0'); }
@@ -61,7 +94,14 @@
   let lastScroll = 0;
   window.addEventListener('scroll', function () {
     const scrollY = window.scrollY;
-    if (navbar) navbar.classList.toggle('scrolled', scrollY > 60);
+    if (navbar) {
+      const wasScrolled = navbar.classList.contains('scrolled');
+      const isScrolled = scrollY > 60;
+      navbar.classList.toggle('scrolled', isScrolled);
+      // Navbar padding changes on scroll, which can nudge the banner's height;
+      // re-measure so the content offset below stays correct.
+      if (wasScrolled !== isScrolled) syncBannerLayout();
+    }
     if (backToTop) backToTop.classList.toggle('visible', scrollY > 600);
     lastScroll = scrollY;
   }, { passive: true });

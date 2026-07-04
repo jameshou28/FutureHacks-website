@@ -63,7 +63,7 @@ img { max-width: 100%; display: block; }
 
 /* ===== NAVIGATION ===== */
 .navbar {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1001;
   padding: 16px 0; transition: var(--transition);
 }
 .navbar.scrolled {
@@ -105,6 +105,38 @@ img { max-width: 100%; display: block; }
 .nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
 .nav-toggle.active span:nth-child(2) { opacity: 0; }
 .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+/* ===== WINNERS BANNER ===== */
+/* Lives inside .navbar so it always tucks flush against the nav, even as the
+   navbar shrinks on scroll. The navbar has no horizontal padding, so the banner
+   is already full-width; the negative bottom margin cancels the navbar's
+   padding-bottom so the banner sits flush at the navbar's bottom edge. */
+.winners-banner {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  background: var(--accent-text); color: var(--white);
+  padding: 12px 48px;
+  margin-top: 16px; margin-bottom: -16px;
+  transition: var(--transition);
+}
+.navbar.scrolled .winners-banner { margin-top: 10px; margin-bottom: -10px; }
+.winners-banner-link {
+  display: flex; align-items: center; justify-content: center;
+  gap: 10px; flex-wrap: wrap; text-align: center;
+  font-size: 0.9rem; font-weight: 600; letter-spacing: -0.01em;
+  color: var(--white); transition: var(--transition);
+}
+.winners-banner-link:hover { opacity: 0.85; }
+.winners-banner-arrow { transition: var(--transition); }
+.winners-banner-link:hover .winners-banner-arrow { transform: translateX(4px); }
+.winners-banner-close {
+  position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  color: var(--white); opacity: 0.7; font-size: 1.4rem; line-height: 1;
+  width: 28px; height: 28px; display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; transition: var(--transition);
+}
+.winners-banner-close:hover { opacity: 1; background: rgba(255,255,255,0.15); }
+.winners-banner.hidden { display: none; }
+body { padding-top: var(--banner-offset, 0px); }
 
 /* ===== HERO ===== */
 .hero {

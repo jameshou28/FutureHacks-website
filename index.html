@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <!-- If JS is disabled, scroll-reveal never fires; show all content. -->
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
   <link rel="icon" href="assets/favicon.png?v=2" type="image/png">
@@ -97,6 +97,14 @@
         <li><a href="#judges">Judges</a></li>
         <li><a href="https://futurehacks.devpost.com/" class="nav-cta" target="_blank" rel="noopener noreferrer">Register</a></li>
       </ul>
+    </div>
+    <!-- Winners Banner (child of navbar so it always tucks right beneath it) -->
+    <div class="winners-banner" id="winnersBanner">
+      <a href="winners.html" class="winners-banner-link">
+        <span class="winners-banner-text">🏆 FutureHacks 2026 winners are here — see the winning projects</span>
+        <span class="winners-banner-arrow">&rarr;</span>
+      </a>
+      <button class="winners-banner-close" id="winnersBannerClose" aria-label="Dismiss banner">&times;</button>
     </div>
   </nav>
 
@@ -672,6 +680,6 @@
     </div>
   </div>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>
