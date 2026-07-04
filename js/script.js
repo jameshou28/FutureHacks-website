@@ -30,9 +30,8 @@
   // The banner lives inside the fixed navbar, so it always stays tucked flush
   // against the nav (no gap when the navbar shrinks on scroll). Because the
   // banner adds to the navbar's height, we push page content down by the
-  // banner's height so nothing hides beneath it.
-  const BANNER_DISMISSED_KEY = 'winnersBannerDismissed';
-
+  // banner's height so nothing hides beneath it. Dismissal is per-page-view
+  // only (not persisted), so the banner reappears on every reload.
   function syncBannerLayout() {
     const bannerVisible = winnersBanner && !winnersBanner.classList.contains('hidden');
     const bannerHeight = bannerVisible ? winnersBanner.offsetHeight : 0;
@@ -40,9 +39,6 @@
   }
 
   if (winnersBanner) {
-    if (localStorage.getItem(BANNER_DISMISSED_KEY) === 'true') {
-      winnersBanner.classList.add('hidden');
-    }
     syncBannerLayout();
     window.addEventListener('resize', syncBannerLayout);
     window.addEventListener('load', syncBannerLayout);
@@ -52,7 +48,6 @@
     winnersBannerClose.addEventListener('click', function (e) {
       e.preventDefault();
       winnersBanner.classList.add('hidden');
-      localStorage.setItem(BANNER_DISMISSED_KEY, 'true');
       syncBannerLayout();
     });
   }
