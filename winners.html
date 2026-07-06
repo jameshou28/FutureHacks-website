@@ -6,11 +6,8 @@
   <title>Winners — FutureHacks 2026</title>
   <meta name="description" content="Meet the winning teams of FutureHacks 2026 — Overall, Advanced, Intermediate, and Beginner track champions.">
   <meta name="author" content="James Hou and Arun Damodaran">
-  <!-- LIVE as of 2026-07-06: robots=index,follow; winners in sitemap.xml; JSON-LD active. -->
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://futurehacks.techshareproject.org/winners">
-
-  <!-- Open Graph / Facebook / Discord / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FutureHacks">
   <meta property="og:title" content="Winners — FutureHacks 2026">
@@ -21,28 +18,22 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="FutureHacks — Build the city of tomorrow, today.">
   <meta property="og:locale" content="en_US">
-
-  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Winners — FutureHacks 2026">
   <meta name="twitter:description" content="Meet the winning teams of FutureHacks 2026.">
   <meta name="twitter:image" content="https://futurehacks.techshareproject.org/assets/og-image.jpg">
   <meta name="twitter:image:alt" content="FutureHacks — Build the city of tomorrow, today.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <!-- If JS is disabled, scroll-reveal never fires; show all content. -->
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="shortcut icon" href="assets/favicon.png">
   <meta name="theme-color" content="#0f172a">
-  <!-- Vercel Web Analytics -->
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 
   <!-- Built by James Hou and Arun Damodaran. -->
-  <!-- Unlisted page: not linked from navbar or sitemap.xml until announcement-ready. -->
 
   <script type="application/ld+json">
   {
@@ -78,9 +69,7 @@
   </script>
 
   <style>
-    /* ===== PAGE-SPECIFIC STYLES: WINNERS ===== */
-
-    /* Hero */
+    /* winners page specific */
     .win-hero {
       padding: 152px 0 80px;
       background-image: radial-gradient(circle, rgba(0,0,0,0.03) 1px, transparent 1px);
@@ -118,7 +107,6 @@
       max-width: 640px;
     }
 
-    /* Stay Connected CTAs */
     .win-connect-panel {
       display: inline-flex;
       flex-direction: column;
@@ -172,7 +160,7 @@
       .win-connect-btn { width: 100%; justify-content: center; }
     }
 
-    /* Winners section */
+    /* winners section */
     .winners-section { background: var(--bg); }
 
     .win-tier-block { margin-bottom: 72px; }
@@ -184,10 +172,25 @@
       text-transform: uppercase; letter-spacing: 0.1em;
       padding: 6px 16px; border-radius: 100px; margin-bottom: 18px;
     }
-    .win-tier-eyebrow--overall      { background: #FDF6DC; color: #8A6D1D; border: 1px solid #E9CE7A; }
-    .win-tier-eyebrow--advanced     { background: #FCE7F3; color: #9D174D; border: 1px solid #F9A8D4; }
-    .win-tier-eyebrow--intermediate { background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
-    .win-tier-eyebrow--beginner     { background: #E9FADC; color: #2B5A14; border: 1px solid #B8E09B; }
+    .win-tier-eyebrow--overall { 
+      background: #FDF6DC; color: #8A6D1D; 
+      border: 1px solid #E9CE7A; 
+    }
+    .win-tier-eyebrow--advanced { 
+      background: #FCE7F3; 
+      color: #9D174D; 
+      border: 1px solid #F9A8D4;
+    }
+    .win-tier-eyebrow--intermediate { 
+      background: #FEF3C7; 
+      color: #92400E; 
+      border: 1px solid #FDE68A; 
+    }
+    .win-tier-eyebrow--beginner {
+      background: #E9FADC; 
+      color: #2B5A14; 
+      border: 1px solid #B8E09B; 
+    }
 
     .win-tier-heading {
       font-family: var(--font-display); font-weight: 800;
@@ -195,7 +198,7 @@
       margin-bottom: 28px; color: var(--text);
     }
 
-    /* Winner Card */
+    /* winner cards */
     .winner-card {
       background: var(--white);
       border: 1px solid var(--border);
@@ -272,7 +275,7 @@
     }
     .winner-card-devpost:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(30,63,14,0.3); }
 
-    /* Click-to-reveal cover */
+    /* click-to-reveal cover */
     .winner-card-cover {
       position: absolute; inset: 0; z-index: 10;
       display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -311,7 +314,7 @@
       pointer-events: none;
     }
 
-    /* Confetti */
+    /* confetti */
     .confetti-burst {
       position: absolute; inset: 0;
       pointer-events: none; overflow: visible;
@@ -331,8 +334,7 @@
       .confetti-piece { display: none; }
       .winner-card-cover { transition: none; }
     }
-
-    /* Closing strip */
+/
     .win-closing {
       background: var(--bg-alt);
       text-align: center;
@@ -348,7 +350,6 @@
     }
     .win-closing .win-connect-panel { margin: 0 auto; text-align: left; }
 
-    /* Responsive */
     @media (max-width: 700px) {
       .win-hero { padding: 120px 16px 64px; }
       .winner-card-trigger { flex-wrap: wrap; padding: 20px; gap: 16px; }
@@ -358,10 +359,9 @@
   </style>
 </head>
 <body>
-  <!-- Grain Overlay -->
   <div class="grain" aria-hidden="true"></div>
 
-  <!-- Navigation -->
+  <!-- nav bar -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html#hero" class="nav-logo">FutureHacks</a>
@@ -383,7 +383,7 @@
 
   <main id="main">
 
-  <!-- Hero -->
+  <!-- hero -->
   <section class="win-hero">
     <div class="container win-hero-inner">
       <span class="win-hero-badge reveal">FutureHacks 2026 Results</span>
@@ -406,11 +406,11 @@
     </div>
   </section>
 
-  <!-- Winners -->
+  <!-- winners -->
   <section class="winners-section section">
     <div class="container">
 
-      <!-- 1st Overall -->
+      <!-- 1st overall -->
       <div class="win-tier-block">
         <span class="win-tier-eyebrow win-tier-eyebrow--overall reveal">🏆 1st Place Overall</span>
         <div class="winner-card winner-card--overall reveal" data-tier="overall">
@@ -435,7 +435,7 @@
         </div>
       </div>
 
-      <!-- 1st Advanced -->
+      <!-- 1st advanced -->
       <div class="win-tier-block">
         <span class="win-tier-eyebrow win-tier-eyebrow--advanced reveal">1st Place, Advanced</span>
         <div class="winner-card winner-card--advanced reveal" data-tier="advanced">
@@ -460,7 +460,7 @@
         </div>
       </div>
 
-      <!-- 1st Intermediate -->
+      <!-- 1st intermediate -->
       <div class="win-tier-block">
         <span class="win-tier-eyebrow win-tier-eyebrow--intermediate reveal">1st Place, Intermediate</span>
         <div class="winner-card winner-card--intermediate reveal" data-tier="intermediate">
@@ -485,7 +485,7 @@
         </div>
       </div>
 
-      <!-- 1st Beginner -->
+      <!-- 1st beginner -->
       <div class="win-tier-block">
         <span class="win-tier-eyebrow win-tier-eyebrow--beginner reveal">1st Place, Beginner</span>
         <div class="winner-card winner-card--beginner reveal" data-tier="beginner">
@@ -513,7 +513,7 @@
     </div>
   </section>
 
-  <!-- Closing -->
+  <!-- closing -->
   <section class="win-closing section">
     <div class="container">
       <h2 class="win-closing-heading reveal">Thanks for building with us</h2>
@@ -536,7 +536,7 @@
 
   </main>
 
-  <!-- Footer -->
+  <!-- footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
@@ -571,6 +571,7 @@
 
   <script src="js/script.js?v=4"></script>
   <script>
+    // confetti logic
     (function () {
       const CONFETTI_COLORS = ['#B8E09B', '#2B5A14', '#FDE68A', '#92400E', '#F9A8D4', '#9D174D', '#E9CE7A', '#8A6D1D'];
       const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

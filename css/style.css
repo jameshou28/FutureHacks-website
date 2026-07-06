@@ -1,4 +1,4 @@
-/* ===== CUSTOM PROPERTIES ===== */
+/* variables */
 :root {
   --bg: #FAFAF7;
   --bg-alt: #F3F3EE;
@@ -22,7 +22,7 @@
   --font-mono: 'JetBrains Mono', monospace; 
 }
 
-/* ===== RESET ===== */
+/* reset */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
@@ -38,18 +38,18 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 ul { list-style: none; }
 img { max-width: 100%; display: block; }
 
-/* ===== GRAIN OVERLAY ===== */
+/* grain */
 .grain {
   position: fixed; inset: 0; z-index: 9999; pointer-events: none; opacity: 0.025;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-repeat: repeat; background-size: 200px;
 }
 
-/* ===== LAYOUT ===== */
+/* layout */
 .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
 .section { padding: 100px 0; }
 
-/* ===== TYPOGRAPHY ===== */
+/* typography */
 .section-eyebrow {
   display: inline-block; font-family: var(--font-mono); font-size: 0.8rem;
   color: var(--accent-text); letter-spacing: 0.08em; text-transform: uppercase;
@@ -61,7 +61,7 @@ img { max-width: 100%; display: block; }
   margin-bottom: 48px; color: var(--text);
 }
 
-/* ===== NAVIGATION ===== */
+/* nav */
 .navbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 1001;
   padding: 16px 0; transition: var(--transition);
@@ -106,11 +106,7 @@ img { max-width: 100%; display: block; }
 .nav-toggle.active span:nth-child(2) { opacity: 0; }
 .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
 
-/* ===== WINNERS BANNER ===== */
-/* Lives inside .navbar so it always tucks flush against the nav, even as the
-   navbar shrinks on scroll. The navbar has no horizontal padding, so the banner
-   is already full-width; the negative bottom margin cancels the navbar's
-   padding-bottom so the banner sits flush at the navbar's bottom edge. */
+/* banner */
 .winners-banner {
   position: relative; display: flex; align-items: center; justify-content: center;
   background: var(--accent-text); color: var(--white);
@@ -138,7 +134,7 @@ img { max-width: 100%; display: block; }
 .winners-banner.hidden { display: none; }
 body { padding-top: var(--banner-offset, 0px); }
 
-/* ===== HERO ===== */
+/* hero */
 .hero {
   min-height: 100vh; display: flex; align-items: center; justify-content: center;
   text-align: center; position: relative; overflow: hidden; padding: 120px 24px 80px;
@@ -166,7 +162,7 @@ body { padding-top: var(--banner-offset, 0px); }
   word-break: break-word; overflow-wrap: break-word;
 }
 
-/* Countdown */
+/* countdown */
 .countdown { display: flex; justify-content: center; gap: 16px; margin-bottom: 48px; }
 .countdown-item {
   background: var(--white); border: 1px solid var(--border);
@@ -182,7 +178,7 @@ body { padding-top: var(--banner-offset, 0px); }
   text-transform: uppercase; letter-spacing: 0.1em; margin-top: 6px;
 }
 
-/* CTA Button */
+/* button */
 .btn-primary {
   display: inline-block; background: var(--green-dark); color: var(--white);
   padding: 16px 40px; border-radius: 100px; font-family: var(--font-display);
@@ -193,7 +189,7 @@ body { padding-top: var(--banner-offset, 0px); }
   transform: translateY(-2px); box-shadow: 0 8px 30px rgba(30,63,14,0.3);
 }
 
-/* ===== PAGE NAV ===== */
+/* pagenav */
 .page-nav { background: var(--bg-alt); padding: 64px 0; }
 .page-nav .section-eyebrow { margin-bottom: 28px; display: block; }
 .page-nav-grid {
@@ -272,7 +268,7 @@ body { padding-top: var(--banner-offset, 0px); }
 @media (max-width: 900px) { .page-nav-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 540px) { .page-nav-grid { grid-template-columns: 1fr; } }
 
-/* ===== ABOUT ===== */
+/* about */
 .about { background: var(--bg); }
 .about-grid {
   display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
@@ -310,7 +306,7 @@ body { padding-top: var(--banner-offset, 0px); }
   50% { transform: translateY(-16px); }
 }
 
-/* ===== TECHSHARE ABOUT SECTION ===== */
+/* techshare */
 .techshare { background: var(--bg); }
 .techshare-stack {
   max-width: 1000px;
@@ -361,7 +357,7 @@ body { padding-top: var(--banner-offset, 0px); }
   .techshare-cta { align-self: center; }
 }
 
-/* ===== MOBILE / RESPONSIVE ADJUSTMENTS ===== */
+/* responsive */
 @media (max-width: 900px) {
   .container { padding: 0 16px; }
   .nav-toggle { display: flex; }
@@ -410,11 +406,11 @@ body { padding-top: var(--banner-offset, 0px); }
   .back-to-top { right: 16px; bottom: 16px; width: 44px; height: 44px; }
 }
 
-/* Improve touch targets */
+/* touch */
 a, button { touch-action: manipulation; }
 
 
-/* ===== DETAILS ===== */
+/* details */
 .details { background: var(--bg-alt); }
 .details-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .detail-card {
@@ -437,7 +433,7 @@ a, button { touch-action: manipulation; }
 }
 .detail-card p { font-size: 0.92rem; color: var(--text-secondary); }
 
-/* ===== SCHEDULE ===== */
+/* schedule */
 .schedule { background: var(--bg); }
 .timeline { max-width: 700px; margin: 0 auto; position: relative; }
 .timeline::before {
@@ -477,7 +473,7 @@ a, button { touch-action: manipulation; }
 }
 .timeline-event-info p { font-size: 0.88rem; color: var(--text-secondary); }
 
-/* ===== SPEAKER CARD ===== */
+/* speaker */
 .speaker-event { cursor: pointer; border-color: var(--accent-strong) !important; background: var(--accent) !important; }
 .speaker-event:hover { box-shadow: var(--shadow-hover) !important; transform: translateY(-2px); }
 .speaker-card-inner { display: flex; align-items: flex-start; gap: 14px; }
@@ -590,7 +586,7 @@ a, button { touch-action: manipulation; }
   }
 }
 
-/* ===== FAQ ===== */
+/* faq */
 .faq { background: var(--bg-alt); }
 .faq-list { max-width: 720px; margin: 0 auto; }
 .faq-item {
@@ -634,7 +630,7 @@ a, button { touch-action: manipulation; }
 }
 .faq-contact a:hover { border-color: var(--accent-text); }
 
-/* ===== JUDGES ===== */
+/* judges */
 .judges { background: var(--bg); }
 .judges-grid {
   display: grid;
@@ -742,7 +738,7 @@ a, button { touch-action: manipulation; }
 @media (max-width: 768px)  { .judges-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px)  { .judges-grid { grid-template-columns: 1fr; } }
 
-/* ===== SPONSORS ===== */
+/* sponsors */
 .sponsors { background: var(--bg); }
 .sponsors-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
@@ -765,14 +761,8 @@ a, button { touch-action: manipulation; }
   max-height: 80px;
   max-width: 100%;
   object-fit: contain;
-  /* filter: grayscale(100%); */
-  /* opacity: 0.75; */
   transition: var(--transition);
 }
-/* .sponsor-box:hover .sponsor-logo {
-  filter: none;
-  opacity: 1;
-} */
 .sponsors-contact {
   text-align: center; margin-top: 48px; font-size: 1rem; color: var(--text-secondary);
 }
@@ -782,7 +772,7 @@ a, button { touch-action: manipulation; }
 }
 .sponsors-contact a:hover { border-color: var(--accent-text); }
 
-/* ===== FOOTER ===== */
+/* footer */
 .footer {
   background: #dce8d4; color: var(--text-secondary); padding: 48px 0 0;
   border-top: 1px solid #c5d4bb;
@@ -811,7 +801,7 @@ a, button { touch-action: manipulation; }
 .footer-bottom { padding: 20px 0; text-align: center; }
 .footer-bottom p { font-size: 0.8rem; color: var(--text-secondary); }
 
-/* ===== BACK TO TOP ===== */
+/* backtotop */
 .back-to-top {
   position: fixed; bottom: 32px; right: 32px; width: 48px; height: 48px;
   background: var(--white); border: 1px solid var(--border); border-radius: 50%;
@@ -825,9 +815,9 @@ a, button { touch-action: manipulation; }
   color: var(--accent-text); transform: translateY(-3px);
 }
 
-/* ===== RESOURCES PAGE — DIVISION LAYOUT ===== */
+/* resources */
 
-/* Hero */
+/* hero */
 .res-hero {
   min-height: 88vh;
   display: flex; align-items: center;
@@ -853,7 +843,7 @@ a, button { touch-action: manipulation; }
   max-width: 560px; line-height: 1.8; margin-bottom: 52px;
 }
 
-/* Jump Buttons */
+/* jumps */
 .res-jumps { display: flex; gap: 14px; flex-wrap: wrap; }
 .res-jump {
   display: inline-flex; align-items: center; gap: 12px;
@@ -878,13 +868,13 @@ a, button { touch-action: manipulation; }
 .res-jump--advanced     { background: #FDF2F8; border-color: #F9A8D4; color: #9D174D; }
 .res-jump--advanced:hover { background: #FCE7F3; border-color: #9D174D; transform: translateY(-2px); box-shadow: var(--shadow-hover); }
 
-/* Active nav state on resources page */
+/* active */
 .nav-active {
   color: var(--accent-text) !important; font-weight: 600 !important;
 }
 .nav-active::after { width: 100% !important; }
 
-/* Division Sections */
+/* division */
 .div-section { padding: 100px 0; }
 .div-section--alt { background: var(--bg-alt); }
 
@@ -897,7 +887,7 @@ a, button { touch-action: manipulation; }
 .div-layout--flip { direction: rtl; }
 .div-layout--flip > * { direction: ltr; }
 
-/* Division Text */
+/* text */
 .div-eyebrow {
   display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
 }
@@ -927,7 +917,7 @@ a, button { touch-action: manipulation; }
   font-size: 0.92rem; color: var(--text-secondary); font-weight: 500;
 }
 
-/* Division Folder Card */
+/* card */
 .div-card {
   background: var(--white);
   border: 1.5px solid var(--border);
@@ -963,7 +953,7 @@ a, button { touch-action: manipulation; }
   font-size: 0.88rem; color: var(--text-secondary); line-height: 1.65;
 }
 
-/* Drive Open Button */
+/* button */
 .div-btn {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 14px 28px; border-radius: 100px;
@@ -987,7 +977,7 @@ a, button { touch-action: manipulation; }
 }
 .div-btn--advanced:hover     { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(157,23,77,0.3); }
 
-/* Responsive */
+/* responsive */
 @media (max-width: 900px) {
   .div-layout, .div-layout--flip {
     grid-template-columns: 1fr;
@@ -1002,7 +992,7 @@ a, button { touch-action: manipulation; }
   .div-section { padding: 72px 0; }
 }
 
-/* ===== RESOURCES PAGE (legacy) ===== */
+/* legacy */
 .resources-hero {
   padding: 160px 0 100px;
   background-image: radial-gradient(circle, rgba(0,0,0,0.03) 1px, transparent 1px);
@@ -1018,7 +1008,7 @@ a, button { touch-action: manipulation; }
   margin-bottom: 56px;
 }
 
-/* Category Jump Buttons */
+/* jumps */
 .category-jumps {
   display: flex; gap: 16px; flex-wrap: wrap;
 }
@@ -1059,7 +1049,7 @@ a, button { touch-action: manipulation; }
 .category-jump--advanced:hover { background: #FCE7F3; border-color: #9D174D; transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 .category-jump--advanced .category-jump-badge { background: #fff; color: #9D174D; }
 
-/* Section layout */
+/* section */
 .resources-section--alt { background: var(--bg-alt); }
 .resources-section-header { margin-bottom: 36px; }
 .resources-section-title {
@@ -1070,7 +1060,7 @@ a, button { touch-action: manipulation; }
   font-size: 1rem; color: var(--text-secondary); max-width: 560px; line-height: 1.7;
 }
 
-/* Level badges */
+/* badges */
 .level-badge {
   display: inline-block; font-family: var(--font-mono); font-size: 0.75rem;
   font-weight: 700; padding: 5px 16px; border-radius: 100px;
@@ -1080,7 +1070,7 @@ a, button { touch-action: manipulation; }
 .level-badge--intermediate { background: #FEF3C7; color: #92400E; }
 .level-badge--advanced     { background: #FCE7F3; color: #9D174D; }
 
-/* PDF Card */
+/* pdf */
 .pdf-card {
   display: flex; align-items: center; gap: 24px;
   background: var(--white); border: 1.5px solid #B8E09B;
@@ -1121,7 +1111,7 @@ a, button { touch-action: manipulation; }
 }
 .pdf-card-btn--advanced:hover { box-shadow: 0 8px 20px rgba(157,23,77,0.3); }
 
-/* Video grid */
+/* video */
 .video-section-label {
   font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted);
@@ -1160,27 +1150,24 @@ a, button { touch-action: manipulation; }
   .video-grid { grid-template-columns: 1fr; }
 }
 
-/* ===== SCROLL REVEAL ===== */
+/* reveal */
 .reveal {
   opacity: 0; transform: translateY(24px);
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
-/* Fallback: if the user prefers reduced motion, show content immediately
-   with no animation rather than fading on scroll. */
+/* motion */
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
-/* Fallback: if JavaScript is disabled the IntersectionObserver never runs,
-   so force all reveal content visible. (scripting: none) covers no-JS
-   browsers; the <noscript> block in each page covers JS errors/blocking. */
+/* noscript */
 @media (scripting: none) {
   .reveal { opacity: 1; transform: none; }
 }
 
-/* ===== RESPONSIVE ===== */
+/* responsive */
 @media (max-width: 1024px) {
   .details-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -1216,7 +1203,7 @@ a, button { touch-action: manipulation; }
   .countdown-label { font-size: 0.55rem; }
 }
 
-/* ===== JUDGE MODAL ===== */
+/* modal */
 .judge-card { cursor: pointer; }
 
 .judge-modal-overlay {
