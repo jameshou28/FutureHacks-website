@@ -9,7 +9,6 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://futurehacks.techshareproject.org/">
 
-  <!-- Open Graph / Facebook / Discord / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FutureHacks">
   <meta property="og:title" content="FutureHacks 2026 — Virtual Student Hackathon">
@@ -21,7 +20,6 @@
   <meta property="og:image:alt" content="FutureHacks — Build the city of tomorrow, today.">
   <meta property="og:locale" content="en_US">
 
-  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FutureHacks 2026 — Virtual Student Hackathon">
   <meta name="twitter:description" content="A free virtual hackathon for students of all skill levels, hosted by the TechShare Project. June 24–28, 2026.">
@@ -33,12 +31,13 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=3">
   <!-- If JS is disabled, scroll-reveal never fires; show all content. -->
+  <link rel="stylesheet" href="css/style.css">
+
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
   <link rel="icon" href="assets/favicon.png?v=2" type="image/png">
   <link rel="shortcut icon" href="assets/favicon.png?v=2">
   <meta name="theme-color" content="#0f172a">
 
-  <!-- Structured data: Event (Google rich results) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,16 +70,12 @@
   }
   </script>
 
-  <!-- Vercel Web Analytics -->
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 
-  <!-- Built by James Hou and Arun Damodaran. -->
 </head>
 <body>
-  <!-- Grain Overlay -->
   <div class="grain" aria-hidden="true"></div>
 
-  <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="nav-logo">FutureHacks</a>
@@ -109,7 +104,6 @@
   </nav>
 
   <main id="main">
-  <!-- Hero Section -->
   <section id="hero" class="hero">
     <div class="hero-decor">
       <div class="hero-circle hero-circle--1"></div>
@@ -141,7 +135,6 @@
     </div>
   </section>
 
-  <!-- About Section -->
   <section id="about" class="about section">
     <div class="container">
       <div class="about-grid">
@@ -159,7 +152,6 @@
     </div>
   </section>
 
-  <!-- About The TechShare Project -->
   <section class="techshare section" aria-labelledby="techshare-heading">
     <div class="container">
       <div class="techshare-stack">
@@ -177,7 +169,6 @@
     </div>
   </section>
 
-  <!-- Details Section -->
   <section id="details" class="details section">
     <div class="container">
       <span class="section-eyebrow reveal">02 / Details</span>
@@ -215,7 +206,6 @@
     </div>
   </section>
 
-  <!-- Schedule Section -->
   <section id="schedule" class="schedule section">
     <div class="container">
       <span class="section-eyebrow reveal">03 / Schedule</span>
@@ -230,7 +220,7 @@
             <a href="https://www.youtube.com/watch?v=LCmubzDgq4k" target="_blank" rel="noopener noreferrer" class="timeline-event timeline-event-link">
               <span class="timeline-time">8:00 AM EDT</span>
               <div class="timeline-event-info">
-                <h4>Opening Ceremony</h4>
+          <h4>Opening Ceremony</h4>
                 <p>Welcome address, rules overview</p>
                 <span class="speaker-learn-more">Watch on YouTube →</span>
               </div>
@@ -348,7 +338,6 @@
       </div>
     </div>
   </section>
-  <!-- Resources CTA Section -->
   <section class="resources-cta section" style="background: var(--white); text-align: center;">
     <div class="container">
       <h2 class="section-heading reveal" style="margin-bottom: 24px;">Looking for Resources or Information?</h2>
@@ -357,7 +346,6 @@
     </div>
   </section>
 
-  <!-- FAQ Section -->
   <section id="faq" class="faq section">
     <div class="container">
       <span class="section-eyebrow reveal">04 / FAQ</span>
@@ -417,7 +405,6 @@
     </div>
   </section>
 
-  <!-- Sponsors Section -->
   <section id="sponsors" class="sponsors section">
     <div class="container">
       <span class="section-eyebrow reveal">05 / Sponsors</span>
@@ -478,7 +465,6 @@
     </div>
   </section>
 
-  <!-- Judges -->
   <section id="judges" class="judges section">
     <div class="container">
       <span class="section-eyebrow reveal">06 / Judges</span>
@@ -620,7 +606,6 @@
   </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
@@ -645,12 +630,10 @@
     </div>
   </footer>
 
-  <!-- Back to Top -->
   <button class="back-to-top" id="backToTop" aria-label="Back to top">
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 16V4M4 9l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
 
-  <!-- Judge Modal -->
   <div class="judge-modal-overlay" id="judgeModal" role="dialog" aria-modal="true" aria-label="Judge details" aria-labelledby="modalJudgeName">
     <div class="judge-modal">
       <button class="judge-modal-close" id="judgeModalClose" aria-label="Close">&times;</button>
@@ -666,7 +649,6 @@
     </div>
   </div>
 
-  <!-- Speaker Modal -->
   <div class="judge-modal-overlay" id="speakerModal" role="dialog" aria-modal="true" aria-label="Speaker details" aria-labelledby="modalSpeakerName">
     <div class="judge-modal speaker-modal">
       <button class="judge-modal-close" id="speakerModalClose" aria-label="Close">&times;</button>
