@@ -242,12 +242,16 @@
     }
     .winner-card-thumb {
       flex-shrink: 0;
-      width: 88px; height: 88px;
+      width: 120px; height: 120px;
       border-radius: var(--radius-sm);
-      background: linear-gradient(135deg, var(--accent) 0%, var(--bg-alt) 100%);
-      border: 1.5px dashed var(--accent-strong);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--accent-text);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+    .winner-card-thumb img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .winner-card-body { flex: 1; min-width: 0; }
     .winner-card-title {
@@ -354,7 +358,7 @@
     @media (max-width: 700px) {
       .win-hero { padding: 120px 16px 64px; }
       .winner-card-trigger { flex-wrap: wrap; padding: 20px; gap: 16px; }
-      .winner-card-thumb { width: 72px; height: 72px; }
+      .winner-card-thumb { width: 88px; height: 88px; }
       .winner-card-detail-content { padding: 0 20px 20px; padding-top: 20px; }
     }
   </style>
@@ -424,14 +428,14 @@
             <span class="winner-card-cover-hint">Click to open →</span>
           </button>
           <div class="winner-card-content">
-            <div class="winner-card-thumb" aria-hidden="true">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16l5-5 4 4 5-6 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="winner-card-thumb">
+              <img src="assets/winning_projects/umbracityparis.png" alt="Umbra City - Paris project screenshot" loading="lazy" width="120" height="120">
             </div>
             <div class="winner-card-body">
-              <h3 class="winner-card-title">[Project Title]</h3>
-              <span class="winner-card-team">[Team Member 1], [Team Member 2], [Team Member 3]</span>
-              <p class="winner-card-desc">[Brief description of the winning project: what it does, the problem it solves, and what makes it stand out.]</p>
-              <a href="#" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
+              <h3 class="winner-card-title">Umbra City - Paris</h3>
+              <span class="winner-card-team">Abhinav K</span>
+              <p class="winner-card-desc">UmbraCity-Paris is a real-time, 3D pedestrian navigation system that routes people through the shadiest streets in a city. It uses actual building heights, tree canopies, and sun geometry to calculate where shadows fall at any given moment, and colors each road on the map by how comfortable it is to walk on.</p>
+              <a href="https://futurehacks.devpost.com/submissions/1066807-umbra-city-paris" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
             </div>
           </div>
         </div>
@@ -449,14 +453,14 @@
             <span class="winner-card-cover-hint">Click to open →</span>
           </button>
           <div class="winner-card-content">
-            <div class="winner-card-thumb" aria-hidden="true">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16l5-5 4 4 5-6 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="winner-card-thumb">
+              <img src="assets/winning_projects/urbancityplanner_dashboard_2035.png" alt="UrbanPulse.AI project screenshot" loading="lazy" width="120" height="120">
             </div>
             <div class="winner-card-body">
-              <h3 class="winner-card-title">[Project Title]</h3>
-              <span class="winner-card-team">[Team Member 1], [Team Member 2]</span>
-              <p class="winner-card-desc">[Brief description of the winning project: what it does, the problem it solves, and what makes it stand out.]</p>
-              <a href="#" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
+              <h3 class="winner-card-title">UrbanPulse.AI</h3>
+              <span class="winner-card-team">Ravi Bhatt</span>
+              <p class="winner-card-desc">UrbanPulse AI is an intelligent urban planning platform that helps users evaluate neighborhoods based on accessibility, affordability, and future development opportunities. It transforms complex urban data into meaningful, actionable insights for citizens, researchers, planners, and policymakers.</p>
+              <a href="https://futurehacks.devpost.com/submissions/1064366-urbanplus-ai" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
             </div>
           </div>
         </div>
@@ -474,14 +478,14 @@
             <span class="winner-card-cover-hint">Click to open →</span>
           </button>
           <div class="winner-card-content">
-            <div class="winner-card-thumb" aria-hidden="true">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16l5-5 4 4 5-6 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="winner-card-thumb">
+              <img src="assets/winning_projects/canopy.png" alt="Canopy project screenshot" loading="lazy" width="120" height="120">
             </div>
             <div class="winner-card-body">
-              <h3 class="winner-card-title">[Project Title]</h3>
-              <span class="winner-card-team">[Team Member 1], [Team Member 2]</span>
-              <p class="winner-card-desc">[Brief description of the winning project: what it does, the problem it solves, and what makes it stand out.]</p>
-              <a href="#" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
+              <h3 class="winner-card-title">Canopy</h3>
+              <span class="winner-card-team">Jayesh Singhal</span>
+              <p class="winner-card-desc">Canopy is a live urban forestry dispatch tool for Chicago. It combines 60 days of 311 tree-service requests, over 50 years of maintenance history, real-time drought data, and the Chicago Hardship Index into a single Canopy Stress Index covering all 77 community areas in the city.</p>
+              <a href="https://futurehacks.devpost.com/submissions/1066856-canopy" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
             </div>
           </div>
         </div>
@@ -499,14 +503,14 @@
             <span class="winner-card-cover-hint">Click to open →</span>
           </button>
           <div class="winner-card-content">
-            <div class="winner-card-thumb" aria-hidden="true">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16l5-5 4 4 5-6 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="winner-card-thumb">
+              <img src="assets/winning_projects/cybertreenet.png" alt="CyberTree Net project screenshot" loading="lazy" width="120" height="120">
             </div>
             <div class="winner-card-body">
-              <h3 class="winner-card-title">[Project Title]</h3>
-              <span class="winner-card-team">[Team Member 1], [Team Member 2]</span>
-              <p class="winner-card-desc">[Brief description of the winning project: what it does, the problem it solves, and what makes it stand out.]</p>
-              <a href="#" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
+              <h3 class="winner-card-title">CyberTree Net</h3>
+              <span class="winner-card-team">Сабырхан Серик</span>
+              <p class="winner-card-desc">CyberTree Net is a web dashboard simulating a network of smart air-filtering trees in Almaty. The project focuses on the software layer: an interactive map with real-time pollution data, charts tracking how much air is cleaned, and a simple interface for checking neighborhood air quality. </p>
+              <a href="https://futurehacks.devpost.com/submissions/1064534-cybertree-net" target="_blank" rel="noopener" class="winner-card-devpost">View on Devpost →</a>
             </div>
           </div>
         </div>
